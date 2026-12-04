@@ -253,6 +253,69 @@ blockquote {
   font-weight: 750;
 }
 .station-meta a { color: var(--red); text-decoration: none; }
+.trip-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: 1.6rem;
+}
+.trip-nav a {
+  text-decoration: none;
+  border: 1px solid var(--line);
+  background: #fff;
+  border-radius: 999px;
+  padding: .5rem .95rem;
+  font-weight: 800;
+  font-size: .9rem;
+  color: #4e4343;
+}
+.trip-nav a:hover, .trip-nav a:focus-visible { color: var(--red); border-color: var(--red); }
+.trip-header {
+  margin-top: 3.2rem;
+  padding-top: 1.6rem;
+  border-top: 2px solid var(--line);
+  scroll-margin-top: 90px;
+}
+.trip-tag {
+  display: inline-block;
+  color: var(--red);
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  font-size: .75rem;
+  font-weight: 900;
+  margin-bottom: .45rem;
+}
+.trip-header h3 { font-size: clamp(1.5rem, 2.6vw, 2.1rem); }
+.trip-header p { color: var(--muted); font-weight: 650; }
+.trip-header + .station-grid { margin-top: 1.4rem; }
+.response-grid {
+  margin-top: 2.2rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.4rem;
+  align-items: start;
+}
+.response-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 1.1rem;
+  border-radius: var(--radius);
+  background: #fff7ef;
+  border: 1px solid var(--line);
+}
+.response-card .document-shot { box-shadow: 0 10px 28px rgba(55, 24, 17, .12); border-radius: 14px; }
+.response-card .document-shot img { aspect-ratio: 4 / 3.4; object-fit: cover; object-position: top; }
+.response-place {
+  margin-top: 1.1rem;
+  color: var(--red);
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  font-size: .75rem;
+  font-weight: 900;
+}
+.response-card blockquote { margin-top: .5rem; font-size: clamp(1.15rem, 1.6vw, 1.35rem); line-height: 1.3; letter-spacing: -.02em; }
+.response-card .attribution { margin-top: auto; padding-top: .9rem; font-size: .9rem; }
 .note-section { background: #fff7ef; }
 .gallery-section { background: #fff; }
 .tabs { display: flex; gap: .6rem; margin-top: 1.6rem; flex-wrap: wrap; }
@@ -281,6 +344,8 @@ blockquote {
 }
 .photo-button { border: 0; background: transparent; padding: 0; cursor: zoom-in; }
 .gallery-item img { width: 100%; aspect-ratio: 4 / 4.7; object-fit: cover; }
+.gallery-item.wide { grid-column: span 2; }
+.gallery-item.wide img { aspect-ratio: 8.2 / 4.7; }
 .gallery-item figcaption { padding: .85rem .95rem 1rem; color: #574a4a; font-weight: 750; font-size: .92rem; }
 .reflection { background: linear-gradient(180deg, #fffdf9, #fff0e8); }
 .reflection .container {
@@ -354,6 +419,7 @@ blockquote {
   .two-column, .station-grid { grid-template-columns: 1fr; }
   .stats-grid { grid-template-columns: repeat(2, 1fr); }
   .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .response-grid { grid-template-columns: 1fr; max-width: 560px; }
 }
 @media (max-width: 700px) {
   .nav { min-height: 66px; }
@@ -379,9 +445,40 @@ blockquote {
   .station-card { grid-template-columns: 1fr; }
   .station-card img { height: 330px; min-height: 0; }
   .stats-grid, .gallery-grid { grid-template-columns: 1fr; }
+  .gallery-item.wide { grid-column: auto; }
+  .gallery-item.wide img { aspect-ratio: 16 / 9; }
   .footer-grid { align-items: flex-start; flex-direction: column; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .button:hover { transform: none; }
 }
+.hero-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: 1.6rem;
+}
+.hero-stats > div {
+  display: flex;
+  flex-direction: column;
+  padding: .85rem 1.1rem;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, .12);
+  border: 1px solid rgba(255, 255, 255, .22);
+}
+.hero-stat-value { font-size: clamp(1.7rem, 3vw, 2.4rem); font-weight: 950; line-height: 1; letter-spacing: -.04em; color: #fff; }
+.hero-stat-label { margin-top: .35rem; font-size: .85rem; font-weight: 750; color: #ffe0d9; }
+.trip-feature {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid var(--line);
+  box-shadow: 0 14px 34px rgba(85, 42, 31, .08);
+}
+.trip-feature .photo-button { flex: 1; display: block; }
+.trip-feature img { width: 100%; height: 100%; min-height: 240px; object-fit: cover; }
+.trip-feature figcaption { padding: .85rem 1.1rem; color: #574a4a; font-weight: 750; font-size: .92rem; }
