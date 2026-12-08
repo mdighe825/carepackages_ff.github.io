@@ -19,11 +19,13 @@ The page is written in the first person as Malhar. Sections, in order: hero, `#s
 Headline facts are repeated in many places with no shared data source, so a change to one must be made everywhere:
 - **Totals** (packages, station count, countries): `<meta>` description and og tags, hero stats, the executive summary paragraph, the `#impact` stat tiles, and the trip headers' station ranges (e.g. "Stations 14–32").
 - **Malhar's grade** (currently a junior at Monta Vista High School): the hero copy and the footer.
-- **A new station delivery** needs: a `station-card` in the right trip block of `#stations` (sequential "Station NN" numbering, address, Google Maps search link, date/time), a matching `gallery-item` in `#panel-delivery`, an update to the city's card in `#impact` (count, station list, and the `city-bar` width as a percentage of the largest city), and updates to the totals above.
+- **A new station delivery** needs: a `station-card` in the right trip block of `#stations` (sequential "Station NN" numbering, address, Google Maps search link, date/time), a matching `gallery-item` in `#panel-delivery`, an update to its tile in `#impact` (count, station list, and the `city-bar` width as a percentage of the largest city), and updates to the totals above.
+
+Firefighter feedback comes from a Google Forms CSV export in `stage/testimonial/` (the QR code in each package links to the form). Every response appears as a `station-note` inside its station card; a curated handful also appears as `quote-card`s under "In their own words" in `#response`, whose lead gives the response and station counts. Attribute quotes by role and station only, without personal names. Only fix a misspelling or fill in a missing word inside [brackets].
 
 Stations are grouped into trips, each with a `trip-header` and an anchor linked from `.trip-nav`: Spring (South Bay), July (Portland), August (Indore), Fall (San Jose), and December (Austin).
 
-In the `#impact` city grid, San Jose has the highlighted `city-card--highlight` style, which spans 2×2 on desktop. With 8 other cities the 4-column grid fills exactly; if the number of city cards changes, recheck for gaps in the last row.
+In the `#impact` city grid, San Jose has the highlighted `city-card--highlight` style, which spans 2×2 on desktop. The other South Bay cities (everything but San Jose) share one "Rest of South Bay, CA" tile with a per-city breakdown; Portland, Indore and Austin each have their own. The four small tiles fill the 4-column grid beside San Jose exactly, so if the number of tiles changes, recheck for gaps.
 
 ## Environment notes
 
