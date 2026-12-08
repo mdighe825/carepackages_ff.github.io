@@ -19,7 +19,7 @@ The page is written in the first person as Malhar. Sections, in order: hero, `#s
 Headline facts are repeated in many places with no shared data source, so a change to one must be made everywhere:
 - **Totals** (packages, station count, countries): `<meta>` description and og tags, hero stats, the executive summary paragraph, the `#impact` stat tiles, and the trip headers' station ranges (e.g. "Stations 14–32").
 - **Malhar's grade** (currently a junior at Monta Vista High School): the hero copy and the footer.
-- **A new station delivery** needs: a `station-card` in the right trip block of `#stations` (sequential "Station NN" numbering, address, Google Maps search link, date/time), a matching `gallery-item` in `#panel-delivery`, an update to its tile in `#impact` (count, station list, and the `city-bar` width as a percentage of the largest city), and updates to the totals above.
+- **A new station delivery** needs: a `station-card` in the right trip block of `#stations` (sequential "Station NN" numbering, address, Google Maps search link, delivery date without the time), a matching `gallery-item` in `#panel-delivery`, an update to its tile in `#impact` (count, station list, and the `city-bar` width as a percentage of the largest city), and updates to the totals above.
 
 Firefighter feedback comes from a Google Forms CSV export in `stage/testimonial/` (the QR code in each package links to the form). Every response appears as a `station-note` inside its station card; a curated handful also appears as `quote-card`s under "In their own words" in `#response`, whose lead gives the response and station counts. Attribute quotes by role and station only, without personal names. Only fix a misspelling or fill in a missing word inside [brackets].
 
