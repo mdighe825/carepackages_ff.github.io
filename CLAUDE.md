@@ -25,6 +25,8 @@ Firefighter feedback comes from a Google Forms CSV export in `stage/testimonial/
 
 Stations are grouped into trips, each with a `trip-header` and an anchor linked from `.trip-nav`: Spring (South Bay), July (Portland), August (Indore), Fall (San Jose), and December (Austin).
 
+Above the city grid, `.coverage` tiles claim 100% coverage of San Jose (all 34 SJFD stations: 1–31, 34, 35, 37) and Cupertino (3 stations). Keep these claims true if a station is added or removed.
+
 In the `#impact` city grid, San Jose has the highlighted `city-card--highlight` style, which spans 2×2 on desktop. The other South Bay cities (everything but San Jose) share one "Rest of South Bay, CA" tile with a per-city breakdown; Portland, Indore and Austin each have their own. The four small tiles fill the 4-column grid beside San Jose exactly, so if the number of tiles changes, recheck for gaps.
 
 ## Environment notes
