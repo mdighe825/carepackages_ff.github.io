@@ -225,8 +225,8 @@ blockquote {
   border: 1px solid var(--line);
   box-shadow: 0 14px 34px rgba(85, 42, 31, .08);
 }
-.station-card .photo-button { width: 100%; height: 100%; }
-.station-card img { width: 100%; height: 100%; min-height: 285px; object-fit: cover; }
+.station-card .photo-button { width: 100%; height: 285px; align-self: start; overflow: hidden; }
+.station-card img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
 .station-body { padding: 1.2rem; display: flex; flex-direction: column; }
 .station-number {
   display: inline-block;
@@ -443,7 +443,7 @@ blockquote {
   .hero-content { padding: 2rem; }
   h1 { font-size: clamp(2.55rem, 13vw, 4rem); }
   .station-card { grid-template-columns: 1fr; }
-  .station-card img { height: 330px; min-height: 0; }
+  .station-card .photo-button { height: 330px; }
   .stats-grid, .gallery-grid { grid-template-columns: 1fr; }
   .gallery-item.wide { grid-column: auto; }
   .gallery-item.wide img { aspect-ratio: 16 / 9; }
